@@ -1,0 +1,17 @@
+# Compiled C++ files
+*.exe
+*.out
+*.o
+*.obj
+*.a
+
+# Editor settings
+.vscode/
+
+# Build directories
+build/
+bin/
+
+# Local testing files
+input.txt
+output.txt
