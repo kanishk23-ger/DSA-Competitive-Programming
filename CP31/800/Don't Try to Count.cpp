@@ -1,3 +1,5 @@
+//Space Complexity - O(m+n)
+//Time Complexity - O(m(m+n))
 #include <bits/stdc++.h>
 using namespace std;
 
